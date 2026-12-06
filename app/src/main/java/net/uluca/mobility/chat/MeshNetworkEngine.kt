@@ -50,7 +50,7 @@ data class MeshStatusSnapshot(
 
 /**
  * Multi-transport emergency & online messaging engine:
- *  1. Online: Wi-Fi / Mobile Data + WebSocket + HTTPS Server Vault Sync (/api/chat/*)
+ *  1. Online: Wi-Fi / Mobile Data + WebSocket + HTTPS Server Vault Sync (/api/chat/ endpoints)
  *  2. Base-Station-Free LAN / Wi-Fi Direct: UDP Multicast 239.255.77.88:44646 with TTL hop relay
  *  3. Base-Station-Free Bluetooth: Bluetooth Classic SPP/RFCOMM + BLE Discovery Beacon
  *  4. External PMR446 / LoRa TNC Bridge over Bluetooth Serial Port Profile (00001101-...)
