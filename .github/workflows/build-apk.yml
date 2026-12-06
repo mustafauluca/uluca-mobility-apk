@@ -3,9 +3,6 @@ name: Build Uluca Mobility APK
 on:
   workflow_dispatch:
   push:
-    paths:
-      - 'apk/**'
-
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -24,11 +21,10 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build Debug APK
-        working-directory: apk
         run: gradle assembleDebug
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: uluca-mobility-bridge-apk
-          path: apk/app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/debug/*.apk
